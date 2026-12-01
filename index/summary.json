@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T10:19:42Z",
+  "generated": "2026-12-01T19:10:43Z",
   "latest": {
     "release": "26.3",
-    "snapshot": "26.4-pre-2"
+    "snapshot": "26.4-pre-3"
   },
   "group_count": 494,
   "groups": [
@@ -11,6 +11,7 @@
       "series": "26.4",
       "releases": [],
       "snapshots": [
+        "26.4-pre-3",
         "26.4-pre-2",
         "26.4-pre-1",
         "26.4-snapshot-10",
@@ -25,11 +26,11 @@
         "26.4-snapshot-1"
       ],
       "latest_release": null,
-      "latest_snapshot": "26.4-pre-2",
-      "latest_time": "2026-11-27T10:00:38+00:00",
+      "latest_snapshot": "26.4-pre-3",
+      "latest_time": "2026-12-01T13:01:32+00:00",
       "mirrored": [],
       "release_count": 0,
-      "snapshot_count": 12
+      "snapshot_count": 13
     },
     {
       "series": "26.3",
@@ -6479,8 +6480,8 @@
       "series": "1.4",
       "releases": [
         "1.4.7",
-        "1.4.6",
         "1.4.5",
+        "1.4.6",
         "1.4.4",
         "1.4.2"
       ],
