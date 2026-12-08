@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T03:07:32Z",
+  "generated": "2026-12-08T13:09:26Z",
   "source": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
-  "version_count": 929,
+  "version_count": 930,
   "latest": {
     "release": "26.3",
-    "snapshot": "26.4-rc-1"
+    "snapshot": "26.4-rc-2"
   },
   "mirrored": {
     "26.3": "versions/26.3.json",
