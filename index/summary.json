@@ -1,15 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T13:09:26Z",
+  "generated": "2026-12-09T14:46:35Z",
   "latest": {
-    "release": "26.3",
-    "snapshot": "26.4-rc-2"
+    "release": "26.4",
+    "snapshot": "26.4"
   },
   "group_count": 494,
   "groups": [
     {
       "series": "26.4",
-      "releases": [],
+      "releases": [
+        "26.4"
+      ],
       "snapshots": [
         "26.4-rc-2",
         "26.4-rc-1",
@@ -27,11 +29,13 @@
         "26.4-snapshot-2",
         "26.4-snapshot-1"
       ],
-      "latest_release": null,
+      "latest_release": "26.4",
       "latest_snapshot": "26.4-rc-2",
-      "latest_time": "2026-12-07T15:21:27+00:00",
-      "mirrored": [],
-      "release_count": 0,
+      "latest_time": "2026-12-08T09:55:40+00:00",
+      "mirrored": [
+        "26.4"
+      ],
+      "release_count": 1,
       "snapshot_count": 15
     },
     {
@@ -129,11 +133,7 @@
       "latest_release": "26.1.2",
       "latest_snapshot": "26.1.2-rc-1",
       "latest_time": "2026-04-09T10:12:23+00:00",
-      "mirrored": [
-        "26.1.2",
-        "26.1.1",
-        "26.1"
-      ],
+      "mirrored": [],
       "release_count": 3,
       "snapshot_count": 19
     },
