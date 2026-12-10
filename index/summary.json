@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T14:46:35Z",
+  "generated": "2026-12-10T16:48:40Z",
   "latest": {
     "release": "26.4",
-    "snapshot": "26.4"
+    "snapshot": "26.4.1-rc-1"
   },
   "group_count": 494,
   "groups": [
@@ -13,6 +13,7 @@
         "26.4"
       ],
       "snapshots": [
+        "26.4.1-rc-1",
         "26.4-rc-2",
         "26.4-rc-1",
         "26.4-pre-3",
@@ -30,13 +31,13 @@
         "26.4-snapshot-1"
       ],
       "latest_release": "26.4",
-      "latest_snapshot": "26.4-rc-2",
-      "latest_time": "2026-12-08T09:55:40+00:00",
+      "latest_snapshot": "26.4.1-rc-1",
+      "latest_time": "2026-12-10T10:08:56+00:00",
       "mirrored": [
         "26.4"
       ],
       "release_count": 1,
-      "snapshot_count": 15
+      "snapshot_count": 16
     },
     {
       "series": "26.3",
